@@ -15,7 +15,7 @@ To be honest, we don't know what BBB means either, hahaha
 
 For all of the front-end assets and understanding the user inputs, please refer to the user guide below.
 
-User Guide: https://gitlab.cci.drexel.edu/fds22/7071/7071-g8/drexel-drift-bbb-studios/-/wikis/User-Guide
+User Guide: https://github.com/AbualiAhmad/Drexel-Drift/wiki/User-Guide
 
 For all functions in our program, please refer to the developer guide below.
 
