@@ -102,6 +102,7 @@ When the user correctly passes through all the checkpoints and cycles through th
 A pause Menu can be accessed on track when clicking the escape button. Here the user will have many features to choose from.
 
 ![image9](https://user-images.githubusercontent.com/107375463/197631132-c2985ecf-a81c-4e4c-be9a-bf2f510ed82a.png)
+
 1. Resume - Takes the user back to the track to resume race.
 
 ![image18](https://user-images.githubusercontent.com/107375463/197631179-8f2d6189-d535-4464-b3a6-14b915bd6213.png)
@@ -109,12 +110,14 @@ A pause Menu can be accessed on track when clicking the escape button. Here the 
 2. Restart - Loads the user back onto the same track, with the same vehicle.
 
 ![image10](https://user-images.githubusercontent.com/107375463/197631207-edb04872-8ec4-4155-8e20-66fae11ff5af.png)
+
 3. Main Menu - Takes the user back to the main menu
 
 ![image16](https://user-images.githubusercontent.com/107375463/197631234-9b755425-ab06-4bb5-9731-0fd62e53c4a8.png)
+
 4. Quit - Close Drexel Drift
 
-![image5](uploads/54e73577ebe6769fd61e37ed449b89dd/image5.png)
+![image5](https://user-images.githubusercontent.com/107375463/197632138-bfb90d80-9498-4aee-b2bf-e0c88d4c78f0.png)
 
 5. Music Volume Slider - Adjust Music Volume
 
