@@ -19,6 +19,6 @@ User Guide: https://gitlab.cci.drexel.edu/fds22/7071/7071-g8/drexel-drift-bbb-st
 
 For all functions in our program, please refer to the developer guide below.
 
-Developer Guide: https://gitlab.cci.drexel.edu/fds22/7071/7071-g8/drexel-drift-bbb-studios/-/wikis/Developer-Guide
+Developer Guide: https://github.com/AbualiAhmad/Drexel-Drift/wiki/Developer-Guide
 
 During the initial development of Drexel Drift between January to June of 2022, we didn't use gitlab to branch and merge the projects; we maintained commits through discord channels and then pushed folders to a portable drive
